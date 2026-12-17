@@ -1,0 +1,7 @@
+{"event":"init","init":{"conversation_id":"c0ffee00-0000-4000-8000-000000000001","model":"gemini-4-neon-high"}}
+{"event":"step_update","step":{"step_index":0,"step_type":"thinking","state":"running","text_delta":"Reading "}}
+{"event":"step_update","step":{"step_index":0,"step_type":"thinking","state":"done","text_delta":"calc.py"}}
+{"event":"step_update","step":{"step_index":1,"step_type":"tool_call","tool_name":"view_file","state":"done"}}
+{"event":"step_update","step":{"step_index":2,"step_type":"agent_response","state":"running","text_delta":"Bug: "}}
+{"event":"step_update","step":{"step_index":2,"step_type":"agent_response","state":"done","text_delta":"add() subtracts."}}
+{"event":"result","result":{"conversation_id":"c0ffee00-0000-4000-8000-000000000001","status":"SUCCESS","response":"Bug: add() subtracts.","num_turns":2,"usage":{"total_tokens":1234},"denied_actions":[]}}

@@ -1,0 +1,2 @@
+{"event":"init","init":{"conversation_id":"conv-fail-1","model":"gemini-4-neon-high"}}
+{"event":"result","result":{"conversation_id":"conv-fail-1","status":"ERROR","response":"Failed to parse file syntax","num_turns":1,"denied_actions":[]}}

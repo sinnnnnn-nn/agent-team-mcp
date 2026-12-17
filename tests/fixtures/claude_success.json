@@ -1,0 +1,1 @@
+{"type": "result", "subtype": "success", "is_error": false, "session_id": "55c3c67a-1718-4352-bbe1-3e4c86e47446", "result": "OK", "num_turns": 1, "total_cost_usd": 0.034654399999999995, "duration_ms": 2352, "permission_denials": [], "terminal_reason": "completed", "stop_reason": "end_turn"}

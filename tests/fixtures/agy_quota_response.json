@@ -1,0 +1,2 @@
+{"event":"init","init":{"conversation_id":"conv-quota-1","model":"gemini-4-neon-high"}}
+{"event":"result","result":{"conversation_id":"conv-quota-1","status":"ERROR","response":"Individual quota reached. Resets in 1h.","num_turns":0,"denied_actions":[]}}

@@ -1,0 +1,9 @@
+{"type":"system","subtype":"init","cwd":"E:\\repo","session_id":"11111111-2222-3333-4444-555555555555","tools":["Read","Grep","Glob"],"model":"claude-opus-5-5","permissionMode":"dontAsk"}
+{"type":"assistant","message":{"id":"msg_1","role":"assistant","content":[{"type":"thinking","thinking":"Let me look at calc.py first."}]},"session_id":"11111111-2222-3333-4444-555555555555"}
+{"type":"assistant","message":{"id":"msg_1","role":"assistant","content":[{"type":"tool_use","id":"toolu_1","name":"Read","input":{"file_path":"E:\\repo\\calc.py"}}]},"session_id":"11111111-2222-3333-4444-555555555555"}
+{"type":"user","message":{"role":"user","content":[{"tool_use_id":"toolu_1","type":"tool_result","content":"def add(a, b):\n    return a - b\n"}]},"session_id":"11111111-2222-3333-4444-555555555555"}
+{"type":"rate_limit_event","rate_limit_info":{"status":"allowed","unifiedWindows":{"five_hour":{"utilization":42.5,"resetsAt":1765650000},"seven_day":{"utilization":13}}},"session_id":"11111111-2222-3333-4444-555555555555"}
+{"type":"assistant","message":{"id":"msg_2","role":"assistant","content":[{"type":"tool_use","id":"toolu_2","name":"Grep","input":{"pattern":"def add","path":"E:\\repo"}}]},"session_id":"11111111-2222-3333-4444-555555555555"}
+{"type":"user","message":{"role":"user","content":[{"tool_use_id":"toolu_2","type":"tool_result","content":[{"type":"text","text":"No matches"}],"is_error":true}]},"session_id":"11111111-2222-3333-4444-555555555555"}
+{"type":"assistant","message":{"id":"msg_3","role":"assistant","content":[{"type":"text","text":"Bug: add() subtracts."}]},"session_id":"11111111-2222-3333-4444-555555555555"}
+{"type":"result","subtype":"success","is_error":false,"duration_ms":12345,"num_turns":3,"result":"Bug: add() subtracts.","session_id":"11111111-2222-3333-4444-555555555555","total_cost_usd":0.1234,"permission_denials":[]}
